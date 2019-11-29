@@ -1,5 +1,3 @@
-# A Core Points Guide for Next.js and MaterialUI
-
 ### Webpack resolve alias
 
 ```
