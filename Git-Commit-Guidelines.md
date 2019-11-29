@@ -1,5 +1,3 @@
-# Git Commit Guidelines
-
 > 使用 Angular 团队提交规范
 
 1 主要有以下组成
