@@ -1,5 +1,3 @@
-# VSCode Guide
-
 ## Preferences Setting （UI/JSON）
 
 > Open Settings
